@@ -1,0 +1,9 @@
+# Pastas de ambiente virtual
+venv/
+.venv/
+
+# Arquivos de sistema/IDE
+.env
+
+# Cache do Python
+__pycache__/
